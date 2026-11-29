@@ -2,7 +2,7 @@
 
 Portfolio personnel réalisé dans le cadre du **BUT Informatique (Semestre 5)** à l'IUT Nord Franche-Comté (Belfort).
 
-🌐 **Site en ligne :** <!-- Remplacer par votre lien GitHub Pages, ex: https://pierrick-b.github.io/Portfolio-Book/ -->
+🌐 **Site en ligne :** https://pierrick-b.github.io/portfolio-book/
 
 ## Aperçu
 
