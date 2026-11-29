@@ -798,6 +798,65 @@ textarea.form-control {
   margin: 6px 0 12px;
 }
 
+/* Lightbox images cliquables */
+.project-thumb-visual img,
+.modal-body img {
+  cursor: zoom-in;
+  transition: transform 0.15s ease;
+}
+
+.project-thumb-visual img:hover,
+.modal-body img:hover {
+  transform: scale(1.02);
+}
+
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 300;
+  cursor: zoom-out;
+}
+
+.lightbox-backdrop.open {
+  display: flex;
+}
+
+.lightbox-img {
+  max-width: min(1100px, 94vw);
+  max-height: 88vh;
+  border: 3px solid #FFFFFF;
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  background: #FFFFFF;
+  cursor: default;
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  width: 42px;
+  height: 42px;
+  font-size: 1.4rem;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.lightbox-close:hover {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
 /* ==========================================================================
    Footer
    ========================================================================== */

@@ -183,9 +183,49 @@
     });
   }
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modalBackdrop?.classList.contains("open")) {
-      closeModal();
+    if (e.key === "Escape") {
+      if (lightbox?.classList.contains("open")) {
+        closeLightbox();
+      } else if (modalBackdrop?.classList.contains("open")) {
+        closeModal();
+      }
     }
+  });
+
+  /* 3b. Lightbox pour agrandir les images (cartes & modales) */
+  const lightbox = document.createElement("div");
+  lightbox.className = "lightbox-backdrop";
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "Aperçu agrandi de l'image");
+  lightbox.innerHTML = `
+    <button class="lightbox-close" type="button" aria-label="Fermer l'aperçu">×</button>
+    <img class="lightbox-img" src="" alt="">
+  `;
+  document.body.appendChild(lightbox);
+
+  const lightboxImg = lightbox.querySelector(".lightbox-img");
+  const lightboxClose = lightbox.querySelector(".lightbox-close");
+
+  function openLightbox(img) {
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt || "";
+    lightbox.classList.add("open");
+    lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove("open");
+  }
+
+  document.addEventListener("click", (e) => {
+    const img = e.target.closest(".project-thumb-visual img, .modal-body img");
+    if (img) openLightbox(img);
+  });
+
+  lightboxClose.addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
   });
 
   /* 4. Validation & envoi du formulaire de contact (Formspree / Web3Forms) */
