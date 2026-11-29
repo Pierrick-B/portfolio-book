@@ -130,6 +130,14 @@ section {
   background: var(--accent-soft);
 }
 
+.card--soft a {
+  color: #1E40AF;
+}
+
+.card--soft a:hover {
+  color: #1E3A8A;
+}
+
 .card--accent {
   background: var(--accent);
   color: #FFFFFF;
@@ -419,7 +427,7 @@ section {
   margin-top: 24px;
 }
 
-.formation-item h3 {
+.formation-item h2 {
   margin: 8px 0 6px;
   font-size: 1.05rem;
   font-weight: 800;

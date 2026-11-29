@@ -73,7 +73,7 @@
       title: "Belfort Pop Con — Plateforme de gestion d'événement",
       html: `
         <p><span class="badge">BUT2 · SAÉ S3-S4 · Équipe de 4</span></p>
-        <img src="assets/popcon_map.png" alt="Carte interactive de Belfort Pop Con" style="width:100%; max-height:380px; object-fit:cover; border-radius:8px; border:2px solid var(--border); box-shadow:var(--shadow-sm); margin:12px 0 16px;">
+        <img src="assets/popcon_map.jpg" alt="Carte interactive de Belfort Pop Con" width="960" height="600" style="width:100%; max-height:380px; object-fit:cover; border-radius:8px; border:2px solid var(--border); box-shadow:var(--shadow-sm); margin:12px 0 16px;">
         <p><strong>Objectif :</strong> Créer une plateforme web complète pour organiser une convention pop culture, utilisable par trois profils : visiteurs, prestataires et administrateurs.</p>
         <h3>Fonctionnalités clés</h3>
         <ul>
