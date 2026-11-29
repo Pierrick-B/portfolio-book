@@ -73,6 +73,7 @@
       title: "Belfort Pop Con — Plateforme de gestion d'événement",
       html: `
         <p><span class="badge">BUT2 · SAÉ S3-S4 · Équipe de 4</span></p>
+        <img src="assets/popcon_map.png" alt="Carte interactive de Belfort Pop Con" style="width:100%; max-height:380px; object-fit:cover; border-radius:8px; border:2px solid var(--border); box-shadow:var(--shadow-sm); margin:12px 0 16px;">
         <p><strong>Objectif :</strong> Créer une plateforme web complète pour organiser une convention pop culture, utilisable par trois profils : visiteurs, prestataires et administrateurs.</p>
         <h3>Fonctionnalités clés</h3>
         <ul>
@@ -91,11 +92,13 @@
       title: "Quixo — Jeu de plateau numérique en Java",
       html: `
         <p><span class="badge badge--year">BUT1 (1re année) · SAÉ S2 · Équipe de 5</span></p>
+        <img src="assets/quixo_menu.png" alt="Menu principal du jeu Quixo" style="width:100%; max-height:380px; object-fit:contain; border-radius:8px; border:2px solid var(--border); box-shadow:var(--shadow-sm); background:var(--bg); margin:12px 0 16px;">
         <p><strong>Objectif :</strong> Adapter numériquement le jeu de stratégie Quixo (plateau 5×5 où les joueurs déplacent et poussent des rangées de cubes pour aligner 5 symboles).</p>
-        <h3>Démarche &amp; livrables</h3>
+        <h3>Démarche &amp; contribution</h3>
         <ul>
           <li>Rédaction du cahier des charges, des spécifications fonctionnelles/techniques et du diagramme de Gantt.</li>
           <li>Développement en <strong>Java</strong> avec le framework <strong>Boardifier</strong> (architecture MVC et interface graphique).</li>
+          <li><strong>Intelligence de jeu (Hard Bot) :</strong> conception de la logique décisionnelle du bot difficile pour évaluer les coups possibles et privilégier les alignements stratégiques ou le blocage de l'adversaire.</li>
         </ul>
         <p><a href="https://github.com/Pierrick-B/Quixo" target="_blank" rel="noopener noreferrer">Voir le dépôt GitHub ↗</a></p>
       `
@@ -104,6 +107,7 @@
       title: "Site e-commerce de boissons — SAÉ 345",
       html: `
         <p><span class="badge badge--year">BUT1 (1re année) · SAÉ 345 · Équipe de 4</span></p>
+        <img src="assets/sae345_commandes.png" alt="Suivi des commandes clients sur le site e-commerce SAÉ 345" style="width:100%; max-height:380px; object-fit:contain; border-radius:8px; border:2px solid var(--border); box-shadow:var(--shadow-sm); background:var(--bg); margin:12px 0 16px;">
         <p><strong>Objectif :</strong> Concevoir une première application web dynamique de vente en ligne reliée à une base de données relationnelle.</p>
         <h3>Ce que j'y ai appris</h3>
         <ul>
@@ -123,7 +127,7 @@
           <li>Les workflows agentiques (<strong>Claude Code</strong>, <strong>Codex</strong>, <strong>Antigravity</strong>) et leur intégration dans un cycle de dev propre (revue de code, tests, garde-fous).</li>
           <li>L'équilibre entre gain de productivité et maîtrise réelle du code produit : garder un esprit critique et comprendre chaque ligne validée.</li>
         </ul>
-        <p><strong>Sources :</strong> Podcast <a href="https://www.youtube.com/@Underscore_" target="_blank" rel="noopener noreferrer">Underscore_ ↗</a>, communautés spécialisées sur Reddit.</p>
+        <p><strong>Sources :</strong> Podcast <a href="https://www.youtube.com/@Underscore_" target="_blank" rel="noopener noreferrer">Underscore_ ↗</a>, et sur Reddit : <code>r/ClaudeAI</code>, <code>r/Anthropic</code>, <code>r/google_antigravity</code>, <code>r/GithubCopilot</code>, <code>r/MistralAI</code>, <code>r/ArtificialInteligence</code>.</p>
       `
     },
     "veille-cyber": {
@@ -134,7 +138,7 @@
         <h3>Points d'attention au quotidien</h3>
         <ul>
           <li>Hygiène de base en développement : requêtes préparées, hachage des mots de passe, principe du moindre privilège et gestion stricte des secrets.</li>
-          <li>Analyse de retours d'expérience et de post-mortems partagés dans <strong>Underscore_</strong> et sur les subreddits sécurité/dev.</li>
+          <li>Analyse de retours d'expérience et de post-mortems partagés dans <strong>Underscore_</strong> et sur <code>r/cybersecurity</code> et <code>r/developpeurs</code>.</li>
         </ul>
       `
     },
